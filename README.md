@@ -48,35 +48,6 @@ I'm **Syauqi**, a versatile learner who enjoys working across **Data** and **Web
 
 ---
 
-### 📌 Featured Projects
-
-> *Ganti nama repo & deskripsi di bawah ini dengan proyek terbaikmu:*
-
-| Project | Focus | Description | Tech |
-| :--- | :--- | :--- | :--- |
-| **[Project Name 1](https://github.com/muhammadsyauqi32)** | 📊 Data | Short description of your EDA / data analytics mini-project | `Python`, `PostgreSQL` |
-| **[Project Name 2](https://github.com/muhammadsyauqi32)** | 📈 Stats | Short description of your statistical analysis / coursework | `R`, `Excel` |
-| **[Project Name 3](https://github.com/muhammadsyauqi32)** | 🌐 Web | Short description of your web project | `Web` |
-
----
-
-### 📈 GitHub Analytics
-
-<div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=muhammadsyauqi32&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadsyauqi32&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=muhammadsyauqi32&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=muhammadsyauqi32&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
-</div>
-
----
-
 ### 🤝 Let's Connect!
 
 <p align="left">
